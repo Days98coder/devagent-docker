@@ -5,7 +5,7 @@ Docker Jenkins agent image for OMERO devspace.
 
 ###  Docker
 
-1. Build container:
+1. Builld container:
 
         make
 
